@@ -1,0 +1,25 @@
+## Hi, I'm Mattis 👋
+
+Third-year computer science engineering student at **INSA Lyon** (Informatique department), from Montpellier.
+I like building things that move: 3D, physics, real-time rendering, and I'm heading toward **computer vision and machine learning research**.
+
+- 🎓 INSA Lyon, Computer Science (2026–), after Polytech Montpellier's preparatory program (ranked 1st in my final year)
+- 🔍 Looking for a **research internship for summer 2027** (vision, 3D, ML)
+- 📫 mattis.bonora@insa-lyon.fr
+
+### Projects
+
+**[Wobble](https://github.com/MattisBONORA/wobble-showcase)** · 3D physics-based climbing game
+Climb a procedurally generated Jenga-like tower without knocking it over while a sniper shoots at you. Rigid-body physics on hundreds of blocks (Rapier), stylized rendering with custom shaders, online multiplayer, automated tests in headless Chrome. Web prototype in three.js, now being ported to Godot 4.
+<a href="https://github.com/MattisBONORA/wobble-showcase"><img src="https://raw.githubusercontent.com/MattisBONORA/wobble-showcase/main/media/climb.jpg" width="420" alt="Wobble"></a>
+
+**ETIC Browser** · internal tool (private repository)
+Home page for the members of ETIC INSA Technologies, INSA Lyon's Junior-Enterprise: their apps, the term's key figures, their calendar. Python backend (FastAPI, SQLAlchemy, PostgreSQL), React + TypeScript frontend, Docker deployment. Built as part of the IT team.
+
+### Student life
+- **ETIC INSA Technologies** (Junior-Enterprise): member of the IT team, working on the overhaul of the information system
+- **INSA Finance Association**: fund management team
+- Organizing team of the *Rencontres IF*, the CS department's internship fair
+
+### Tools
+`Python` `C/C++` `Java` `JavaScript/TypeScript` `SQL` · `three.js` `Godot` `React` · `Git` `Linux` `Docker` `LaTeX`
