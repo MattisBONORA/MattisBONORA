@@ -9,9 +9,9 @@ I like building things that move: 3D, physics, real-time rendering, and I'm head
 
 ### Projects
 
-**[Wobble](https://github.com/MattisBONORA/wobble-showcase)** · 3D physics-based climbing game
-Climb a procedurally generated Jenga-like tower without knocking it over while a sniper shoots at you. Rigid-body physics on hundreds of blocks (Rapier), stylized rendering with custom shaders, online multiplayer, automated tests in headless Chrome. Web prototype in three.js, now being ported to Godot 4.
-<a href="https://github.com/MattisBONORA/wobble-showcase"><img src="https://raw.githubusercontent.com/MattisBONORA/wobble-showcase/main/media/climb.jpg" width="420" alt="Wobble"></a>
+**[Wobble](https://github.com/MattisBONORA/wobble-showcase)** · 3D multiplayer physics game (Godot 4, Jolt)
+Climb a procedurally generated Jenga-like tower without knocking it over while a sniper shoots at you. Custom structural model of the tower (center of mass and support area at each floor), 4-player online lobby, creative mode with a live-physics editor, automated tests. Started as a three.js web prototype, then ported to Godot after profiling.
+<a href="https://github.com/MattisBONORA/wobble-showcase"><img src="https://raw.githubusercontent.com/MattisBONORA/wobble-showcase/main/media/godot/play_duel.jpg" width="420" alt="Wobble"></a>
 
 **ETIC Browser** · internal tool (private repository)
 Home page for the members of ETIC INSA Technologies, INSA Lyon's Junior-Enterprise: their apps, the term's key figures, their calendar. Python backend (FastAPI, SQLAlchemy, PostgreSQL), React + TypeScript frontend, Docker deployment. Built as part of the IT team.
